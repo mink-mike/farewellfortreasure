@@ -64,34 +64,6 @@
       </div>
       <div class="memory-grid" id="memory-grid"></div>
     </section>
-
-    <section class="section wishes" id="written-wishes" aria-labelledby="wishes-title">
-      <div class="section-heading">
-        <span class="section-mark" aria-hidden="true">♡</span>
-        <h2 id="wishes-title">Written wishes</h2>
-        <p>A little corner for the things we want you to carry with you.</p>
-      </div>
-      <div class="wishes-layout">
-        <form class="wish-form" id="write">
-          <h3>Write a note</h3>
-          <label for="wish-name">Your name</label>
-          <input id="wish-name" name="name" autocomplete="name" placeholder="e.g. May" required maxlength="60">
-          <label for="wish-message">Your message</label>
-          <textarea id="wish-message" name="message" rows="4" placeholder="Tell them what you’ll miss or wish them well…" required maxlength="500" aria-describedby="wish-count"></textarea>
-          <div class="form-bottom">
-            <button class="button primary" type="submit">Post wish <span aria-hidden="true">↗</span></button>
-            <span class="count" id="wish-count">0 / 500</span>
-          </div>
-          <p class="form-status" id="form-status" role="status"></p>
-        </form>
-        <div class="wish-board">
-          <p id="board-status" role="status">Loading wishes…</p>
-          <button class="text-button" id="retry-wishes" type="button" hidden>Try again</button>
-          <ul class="wish-list" id="wish-list" aria-label="Team wishes"></ul>
-          <button class="button secondary" id="more-wishes" type="button" hidden>Show more wishes <span aria-hidden="true">↓</span></button>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
