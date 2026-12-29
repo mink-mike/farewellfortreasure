@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffe5f0">
+  <meta name="description" content="A farewell postcard from the team, filled with memories and warm wishes.">
+  <title>With Love, From Us</title>
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top"><span aria-hidden="true">♡</span> With Love, From Us</a>
+      <nav aria-label="Main navigation">
+        <a href="#memories">Memories</a>
+        <a class="nav-cta" href="#wishes">Wish from your colleagues <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="postcard-title">
+      <div class="postcard">
+        <div class="postcard-copy">
+          <p class="eyebrow"><span aria-hidden="true">✧</span> A FAREWELL POSTCARD</p>
+          <h1 id="postcard-title">Goodbyes aren’t<br><span>forever.</span></h1>
+          <p class="intro" id="intro">From coffee breaks to big wins, thanks for making the everyday feel a little more special. We’ll be cheering you on wherever you go next.</p>
+          <p class="signature">With love, <span id="sender">your team</span> <span aria-hidden="true">♡</span></p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="button primary" href="#wishes"><span class="play-icon" aria-hidden="true"></span> Wish from your colleagues</a>
+        <a class="button secondary" href="#memories">Explore our memories <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="wishes" aria-labelledby="video-title">
+      <div class="section-heading">
+        <span class="section-mark" aria-hidden="true">♡</span>
+        <h2 id="video-title">Wish from your colleagues</h2>
+      </div>
+      <div class="video-frame">
+        <div class="video-placeholder" id="video-placeholder">
+          <div class="video-badge" aria-hidden="true"><span class="play-icon"></span></div>
+          <p id="video-status" role="status">Your farewell video is coming soon.</p>
+        </div>
+        <video id="farewell-video" aria-labelledby="video-title" controls playsinline preload="metadata" hidden>
+          Your browser does not support video playback.
+        </video>
+      </div>
+    </section>
+
+    <section class="section" id="memories" aria-labelledby="memories-title">
+      <div class="section-heading">
+        <span class="section-mark" aria-hidden="true">✿</span>
+        <h2 id="memories-title">The little things we’ll miss</h2>
+        <p id="memories-intro">A few snapshots of the days we got to spend together.</p>
+      </div>
+      <div class="memory-grid" id="memory-grid"></div>
+    </section>
+
+    <section class="section wishes" id="written-wishes" aria-labelledby="wishes-title">
+      <div class="section-heading">
+        <span class="section-mark" aria-hidden="true">♡</span>
+        <h2 id="wishes-title">Written wishes</h2>
+        <p>A little corner for the things we want you to carry with you.</p>
+      </div>
+      <div class="wishes-layout">
+        <form class="wish-form" id="write">
+          <h3>Write a note</h3>
+          <label for="wish-name">Your name</label>
+          <input id="wish-name" name="name" autocomplete="name" placeholder="e.g. May" required maxlength="60">
+          <label for="wish-message">Your message</label>
+          <textarea id="wish-message" name="message" rows="4" placeholder="Tell them what you’ll miss or wish them well…" required maxlength="500" aria-describedby="wish-count"></textarea>
+          <div class="form-bottom">
+            <button class="button primary" type="submit">Post wish <span aria-hidden="true">↗</span></button>
+            <span class="count" id="wish-count">0 / 500</span>
+          </div>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+        <div class="wish-board">
+          <p id="board-status" role="status">Loading wishes…</p>
+          <button class="text-button" id="retry-wishes" type="button" hidden>Try again</button>
+          <ul class="wish-list" id="wish-list" aria-label="Team wishes"></ul>
+          <button class="button secondary" id="more-wishes" type="button" hidden>Show more wishes <span aria-hidden="true">↓</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span><span class="footer-heart" aria-hidden="true">♡</span> With Love, From Us</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
