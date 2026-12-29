@@ -1,6 +1,6 @@
 # With Love, From Us
 
-A pink farewell postcard with a team video and a photo scrapbook. The site uses plain HTML, CSS, and JavaScript with no npm dependencies.
+A pink farewell postcard with a team video and a separate photo scrapbook. The site uses plain HTML, CSS, and JavaScript with no npm dependencies.
 
 ## Run locally
 
@@ -15,7 +15,7 @@ Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
 ## Personalize the postcard
 
 - Edit [public/content.js](public/content.js) to add the recipient’s name and update the sender, message, and memory captions.
-- The three memory cards currently use generated sample photos and captions. Put your own photos in `public/assets/` and update the memory entries in `public/content.js`. Add or remove entries as needed.
+- The three memory cards currently use generated sample photos and captions. The scrapbook lives at `/memories.html`. Put your photos in `public/assets/` and add one entry per photo in the `memories` array in `public/content.js`. Use `caption` for the remark below each photo and `alt` for a brief description of the image. The `title` is optional.
 
 ## Add the farewell video
 
