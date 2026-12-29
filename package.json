@@ -1,0 +1,8 @@
+{
+  "name": "farewell-postcard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "node --env-file-if-exists=.env.local dev.mjs" },
+  "engines": { "node": "24.x" }
+}
