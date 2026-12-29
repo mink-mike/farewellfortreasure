@@ -1,5 +1,7 @@
 import { postcard } from "./content.js";
 
+if (location.hash === "#memories") location.replace("/memories.html");
+
 const get = (id) => document.getElementById(id);
 
 if (postcard.recipient) {
@@ -7,7 +9,6 @@ if (postcard.recipient) {
 }
 get("intro").textContent = postcard.intro;
 get("sender").textContent = postcard.sender;
-get("memories-intro").textContent = postcard.memoriesIntro;
 
 const video = get("farewell-video");
 const videoPlaceholder = get("video-placeholder");
@@ -22,22 +23,4 @@ if (postcard.video.src) {
   videoPlaceholder.hidden = true;
   video.hidden = false;
   video.src = postcard.video.src;
-}
-
-for (const memory of postcard.memories) {
-  const figure = document.createElement("figure");
-  figure.className = "memory";
-  const img = document.createElement("img");
-  img.src = memory.image;
-  img.alt = memory.alt;
-  img.loading = "lazy";
-  img.decoding = "async";
-  const caption = document.createElement("figcaption");
-  const title = document.createElement("h3");
-  title.textContent = memory.title;
-  const note = document.createElement("p");
-  note.textContent = memory.caption;
-  caption.append(title, note);
-  figure.append(img, caption);
-  get("memory-grid").append(figure);
 }
