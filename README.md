@@ -1,6 +1,6 @@
 # With Love, From Us
 
-A pink farewell postcard with a team video, a photo scrapbook, and a shared written wish board. The site uses plain HTML, CSS, and JavaScript with no npm dependencies.
+A pink farewell postcard with a team video and a photo scrapbook. The site uses plain HTML, CSS, and JavaScript with no npm dependencies.
 
 ## Run locally
 
@@ -10,7 +10,7 @@ Install Node.js 24 and run:
 npm run dev
 ```
 
-Open [http://127.0.0.1:3000](http://127.0.0.1:3000). Local wishes are saved in the ignored `.local/wishes.jsonl` file and survive server restarts.
+Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
 
 ## Personalize the postcard
 
@@ -27,11 +27,7 @@ For local testing, put an MP4 in `public/assets/` and set `video.src` to its sit
 
 ## Deploy to Vercel
 
-1. Import this project folder into Vercel with the **Other** framework preset. The included config serves `public/` and exposes the serverless route at `/api/wishes`.
-2. Create an [Upstash Redis database](https://upstash.com/docs/redis/features/restapi) and set `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` in your Vercel project’s environment variables. Keep the token server-side. Use separate databases or distinct `WISHES_KEY` values if Preview and Production should have separate wish boards.
-3. Deploy and share the link with colleagues. The wishes are visible to anyone who can access the deployment, and visitors can post a name and message without signing in.
-
-For local testing against Redis, copy `.env.example` to `.env.local` and fill in the connection values. Use a test database or a separate `WISHES_KEY` if you want to keep local test wishes off the live board.
+Import the project with the **Other** framework preset, or upload the project archive to Vercel Drop. The included config serves `public/`. Use the existing Vercel project when uploading an update to keep the same public URL.
 
 [Vercel’s static build guide](https://vercel.com/docs/builds/configure-a-build) · [Vercel Functions quickstart](https://vercel.com/docs/functions/quickstart)
 
